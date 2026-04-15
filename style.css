@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+body {
+  font-family: "Open Sans", sans-serif;
+}
+.bg-header {
+  background-color: #133c68;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+}
+.hero-image {
+  width: 100%;
+  height: clamp(500px, 730px, 1000px);
+  object-fit: unset;
+}
+.banner{
+    display: flex;
+    justify-content: space-around;
+}
+.banner >a>img{
+    height: 50px;
+}
+.h1{
+  color: #133c68;
+}
+#productos{
+  scroll-margin-top: 5rem;
+}
+@media (max-width: 575.98px) {
+  .hero-image {
+    height: clamp(320px, 70vh, 520px);
+    object-fit: cover;
+  }
+  .hero-cta {
+    width: min(92vw, 640px);
+  }
+  .banner{
+    width: auto;
+    overflow-x: auto;
+    gap: 16px;
+    padding: 8px 12px;
+    -webkit-overflow-scrolling: touch;
+  }
+}
