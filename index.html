@@ -23,7 +23,7 @@
   <body>
     <header>
       <!-- BARRA DE NAVEGACION -->
-      <nav class="navbar navbar-expand-lg bg-header bg-gradient p-3 shadow">
+      <nav class="navbar navbar-expand-lg bg-header bg-gradient p-2 shadow">
         <div class="container-fluid">
           <a class="navbar-brand brand-badge fw-bolder text-light" href="#">
             <i class="bi bi-car-front-fill"></i>
@@ -85,6 +85,8 @@
                 <a
                   class="account-link text-light text-decoration-none d-flex align-items-center gap-2 fs-5"
                   href="#"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalInicioSesion"
                 >
                   <i class="bi bi-person-circle fs-5"></i>
                   <span>Mi cuenta</span>
@@ -97,9 +99,9 @@
                   <i class="bi bi-cart3 fs-5"></i>
                   <span
                     class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                    id="countCar"
                   >
                     0
-                    <span class="visually-hidden">articulos en el carrito</span>
                   </span>
                 </a>
               </div>
@@ -161,15 +163,17 @@
           class="position-absolute bottom-0 start-50 translate-middle-x mb-4 px-3 hero-cta"
         >
           <div class="d-flex flex-column flex-sm-row gap-2 p-4">
-            <a href="#" class="btn btn-warning fw-bold p-3">Ver catalogo</a>
+            <a href="#productos" class="btn btn-warning fw-bold p-3"
+              >Ver catalogo</a
+            >
             <a href="#" class="btn btn-outline-light fw-bold p-3"
               >Contactanos</a
             >
           </div>
         </div>
       </div>
-      <!-- SECCION MARCAS -->
-      <div class="container-fluid mt-3 bg-body-secondary p-2 banner">
+      <!-- SECCION CONTAINER MARCAS -->
+      <div class="container-fluid mt-3 bg-light-subtle p-2 banner">
         <a href="">
           <img
             src="images/proveedores/13472TA270O5-removebg-preview.png"
@@ -216,7 +220,13 @@
                   bomba de agua electrónica de alta precisión. Diseñada para
                   ofrecer un flujo eficiente y constante.
                 </p>
-                <a href="#" class="btn btn-primary w-100">Ver detalles</a>
+                <a
+                  href="#"
+                  class="btn btn-primary w-100"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto1"
+                  >Ver detalles</a
+                >
               </div>
             </div>
           </div>
@@ -236,7 +246,13 @@
                   filtro de aceite de alta calidad. Diseñado para mantener tu
                   motor en perfectas condiciones.
                 </p>
-                <a href="#" class="btn btn-primary w-100">Ver detalles</a>
+                <a
+                  href="#"
+                  class="btn btn-primary w-100"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto2"
+                  >Ver detalles</a
+                >
               </div>
             </div>
           </div>
@@ -256,7 +272,13 @@
                   de freno posterior de alta calidad. Diseñado para ofrecer un
                   rendimiento confiable.
                 </p>
-                <a href="#" class="btn btn-primary w-100">Ver detalles</a>
+                <a
+                  href="#"
+                  class="btn btn-primary w-100"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto3"
+                  >Ver detalles</a
+                >
               </div>
             </div>
           </div>
@@ -274,93 +296,516 @@
                   Brembo de alta calidad. Diseñadas para ofrecer un frenado
                   seguro y confiable en todas las condiciones de conducción.
                 </p>
-                <a href="#" class="btn btn-primary w-100">Ver detalles</a>
+                <a
+                  href="#"
+                  class="btn btn-primary w-100"
+                  data-bs-toggle="modal"
+                  data-bs-target="#modalProducto4"
+                  >Ver detalles</a
+                >
               </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-4">
+          <a href="" class="btn btn-outline-primary p-3 rounded-4 shadow"
+            >Ver todos los productos</a
+          >
+        </div>
+      </div>
+      <!-- SECCION DE BANNERS -->
+      <div class="container mt-5">
+        <div class="row gap-sm-3 gap-4 gap-md-0">
+          <div class="col-sm-12 col-md-4">
+            <img
+              class="img-fluid rounded"
+              src="images/banners/frase1.jpg"
+              alt="Bike"
+            />
+          </div>
+          <div class="col-sm-12 col-md-4">
+            <img
+              class="img-fluid rounded"
+              src="images/banners/frase2.jpg"
+              alt="Bike"
+            />
+          </div>
+          <div class="col-sm-12 col-md-4">
+            <img
+              class="img-fluid rounded"
+              src="images/banners/frase3.jpg"
+              alt="Bike"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- MODALES PARA LOS PRODUCTOS -->
+      <!-- MODAL PARA BOMBA DE AGUA -->
+      <div
+        class="modal fade"
+        id="modalProducto1"
+        tabindex="-1"
+        aria-labelledby="modalProducto1Label"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalProducto1Label">
+                Bomba de agua electrónica para Audi Q3
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Cerrar"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="card w-100 border-0" style="width: 18rem">
+                <img
+                  src="images/productos/bomba de agua.png"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <p class="card-text">
+                    Optimiza el sistema de refrigeración de tu Audi Q3 con esta
+                    bomba de agua electrónica de alta precisión. Diseñada para
+                    ofrecer un flujo eficiente y constante.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="modal-footer d-flex flex-column flex-sm-row align-items-center justify-content-between gap-3"
+            >
+              <div class="fw-bold fs-5" id="product-price">S/ 320.00</div>
+              <div class="input-group w-auto" aria-label="Cantidad">
+                <button
+                  class="btn btn-outline-secondary"
+                  type="button"
+                  aria-label="Disminuir cantidad"
+                  id="decrement"
+                >
+                  -
+                </button>
+                <input
+                  type="text"
+                  class="form-control text-center"
+                  value="1"
+                  aria-label="Cantidad seleccionada"
+                  style="max-width: 70px"
+                  id="cantidadProducto"
+                />
+                <button
+                  class="btn btn-outline-secondary"
+                  type="button"
+                  aria-label="Aumentar cantidad"
+                  id="increment"
+                >
+                  +
+                </button>
+              </div>
+              <button class="btn btn-outline-success" id="addCar">
+                Agregar al carro
+              </button>
             </div>
           </div>
         </div>
       </div>
-      <div class="container mt-5" id="productos">
-        <div class="row g-4">
-          <div class="col-12 col-md-6 col-lg-3">
-            <div class="card border-0 rounded-3 shadow">
-              <img
-                class="card-img-top"
-                src="images/productos/bomba de agua.png"
-                alt="Card image cap"
-              />
-              <div class="card-body">
-                <h5 class="card-title fw-bold">
-                  Bomba de agua electrónica para Audi Q3
-                </h5>
-                <p class="card-text">
-                  Optimiza el sistema de refrigeración de tu Audi Q3 con esta
-                  bomba de agua electrónica de alta precisión. Diseñada para
-                  ofrecer un flujo eficiente y constante.
-                </p>
-                <a href="#" class="btn btn-primary w-100">Ver detalles</a>
+      <!-- MODAL PARA FILTRO DE ACEITE -->
+      <div
+        class="modal fade"
+        id="modalProducto2"
+        tabindex="-1"
+        aria-labelledby="modalProducto2Label"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalProducto2Label">
+                Filtro de aceite para Volkswagen Amarok
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Cerrar"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="card w-100 border-0" style="width: 18rem">
+                <img
+                  src="images/productos/filtro.png"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <p class="card-text">
+                    Optimiza el rendimiento de tu Volkswagen Amarok con este
+                    filtro de aceite de alta calidad. Diseñado para mantener tu
+                    motor en perfectas condiciones.
+                  </p>
+                </div>
               </div>
             </div>
-          </div>
-          <div class="col-12 col-md-6 col-lg-3">
-            <div class="card border-0 rounded-3 shadow">
-              <img
-                class="card-img-top"
-                src="images/productos/filtro.png"
-                alt="Card image cap"
-              />
-              <div class="card-body">
-                <h5 class="card-title fw-bold">
-                  Filtro de aceite para Volkswagen Amarok
-                </h5>
-                <p class="card-text">
-                  Optimiza el rendimiento de tu Volkswagen Amarok con este
-                  filtro de aceite de alta calidad. Diseñado para mantener tu
-                  motor en perfectas condiciones.
-                </p>
-                <a href="#" class="btn btn-primary w-100">Ver detalles</a>
+            <div
+              class="modal-footer d-flex flex-column flex-sm-row align-items-center justify-content-between gap-3"
+            >
+              <div class="fw-bold fs-5" id="product-price">S/ 120.00</div>
+              <div class="input-group w-auto" aria-label="Cantidad">
+                <button
+                  class="btn btn-outline-secondary"
+                  type="button"
+                  aria-label="Disminuir cantidad"
+                  id="decrement"
+                >
+                  -
+                </button>
+                <input
+                  type="text"
+                  class="form-control text-center"
+                  value="1"
+                  aria-label="Cantidad seleccionada"
+                  style="max-width: 70px"
+                  id="cantidadProducto"
+                />
+                <button
+                  class="btn btn-outline-secondary"
+                  type="button"
+                  aria-label="Aumentar cantidad"
+                  id="increment"
+                >
+                  +
+                </button>
               </div>
-            </div>
-          </div>
-          <div class="col-12 col-md-6 col-lg-3">
-            <div class="card border-0 rounded-3 shadow">
-              <img
-                class="card-img-top"
-                src="images/productos/freno.png"
-                alt="Card image cap"
-              />
-              <div class="card-body">
-                <h5 class="card-title fw-bold">
-                  Disco de freno posterior para Volkswagen Golf
-                </h5>
-                <p class="card-text">
-                  Optimiza el rendimiento de tu Volkswagen Golf con este disco
-                  de freno posterior de alta calidad. Diseñado para ofrecer un
-                  rendimiento confiable.
-                </p>
-                <a href="#" class="btn btn-primary w-100">Ver detalles</a>
-              </div>
-            </div>
-          </div>
-          <div class="col-12 col-md-6 col-lg-3">
-            <div class="card border-0 rounded-3 shadow">
-              <img
-                class="card-img-top"
-                src="images/productos/pastillas.png"
-                alt="Card image cap"
-              />
-              <div class="card-body">
-                <h5 class="card-title fw-bold">Pastillas de freno Brembo</h5>
-                <p class="card-text">
-                  Optimiza el rendimiento de tus frenos con estas pastillas
-                  Brembo de alta calidad. Diseñadas para ofrecer un frenado
-                  seguro y confiable en todas las condiciones de conducción.
-                </p>
-                <a href="#" class="btn btn-primary w-100">Ver detalles</a>
-              </div>
+              <button class="btn btn-outline-success" id="addCar">
+                Agregar al carro
+              </button>
             </div>
           </div>
         </div>
+      </div>
+      <!-- MODAL PARA DISCO DE FRENO -->
+      <div
+        class="modal fade"
+        id="modalProducto3"
+        tabindex="-1"
+        aria-labelledby="modalProducto3Label"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalProducto3Label">
+                Disco de freno posterior para Volkswagen Golf
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Cerrar"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="card w-100 border-0" style="width: 18rem">
+                <img
+                  src="images/productos/freno.png"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <p class="card-text">
+                    Optimiza el rendimiento de tu Volkswagen Golf con este disco
+                    de freno posterior de alta calidad. Diseñado para ofrecer un
+                    rendimiento confiable.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="modal-footer d-flex flex-column flex-sm-row align-items-center justify-content-between gap-3"
+            >
+              <div class="fw-bold fs-5" id="product-price">S/ 280.00</div>
+              <div class="input-group w-auto" aria-label="Cantidad">
+                <button
+                  class="btn btn-outline-secondary"
+                  type="button"
+                  aria-label="Disminuir cantidad"
+                  id="decrement"
+                >
+                  -
+                </button>
+                <input
+                  type="text"
+                  class="form-control text-center"
+                  value="1"
+                  aria-label="Cantidad seleccionada"
+                  style="max-width: 70px"
+                  id="cantidadProducto"
+                />
+                <button
+                  class="btn btn-outline-secondary"
+                  type="button"
+                  aria-label="Aumentar cantidad"
+                  id="increment"
+                >
+                  +
+                </button>
+              </div>
+              <button class="btn btn-outline-success" id="addCar">
+                Agregar al carro
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- MODAL PARA PASTILLAS DE FRENO -->
+      <div
+        class="modal fade"
+        id="modalProducto4"
+        tabindex="-1"
+        aria-labelledby="modalProducto4Label"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalProducto4Label">
+                Pastillas de freno Brembo
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Cerrar"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="card w-100 border-0" style="width: 18rem">
+                <img
+                  src="images/productos/pastillas.png"
+                  class="card-img-top"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <p class="card-text">
+                    Optimiza el rendimiento de tus frenos con estas pastillas
+                    Brembo de alta calidad. Diseñadas para ofrecer un frenado
+                    seguro y confiable en todas las condiciones de conducción.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div
+              class="modal-footer d-flex flex-column flex-sm-row align-items-center justify-content-between gap-3"
+            >
+              <div class="fw-bold fs-5" id="product-price">S/ 25.00</div>
+              <div class="input-group w-auto" aria-label="Cantidad">
+                <button
+                  class="btn btn-outline-secondary"
+                  type="button"
+                  aria-label="Disminuir cantidad"
+                  id="decrement"
+                >
+                  -
+                </button>
+                <input
+                  type="text"
+                  class="form-control text-center"
+                  value="1"
+                  aria-label="Cantidad seleccionada"
+                  style="max-width: 70px"
+                  id="cantidadProducto"
+                />
+                <button
+                  class="btn btn-outline-secondary"
+                  type="button"
+                  aria-label="Aumentar cantidad"
+                  id="increment"
+                >
+                  +
+                </button>
+              </div>
+              <button class="btn btn-outline-success" id="addCar">
+                Agregar al carro
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- MODAL PARA REGISTRO DE USUARIOS -->
+      <div
+        class="modal fade"
+        id="modalInicioSesion"
+        aria-hidden="true"
+        aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header bg-primary text-white bg-gradient">
+              <h5 class="modal-title" id="exampleModalToggleLabel">
+                Inicia sesión
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label for="exampleInputEmail1" class="form-label"
+                    >Correo electrónico</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="exampleInputEmail1"
+                    aria-describedby="emailHelp"
+                    placeholder="nombre@ejemplo.com"
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="exampleInputPassword1" class="form-label"
+                    >Contraseña</label
+                  >
+                  <input
+                    type="password"
+                    class="form-control"
+                    id="exampleInputPassword1"
+                    placeholder="******"
+                  />
+                </div>
+                <div class="mb-3 form-check">
+                  <input
+                    type="checkbox"
+                    class="form-check-input"
+                    id="exampleCheck1"
+                  />
+                  <label class="form-check-label" for="exampleCheck1"
+                    >Guardar sesíon</label
+                  >
+                </div>
+              </form>
+            </div>
+            <div
+              class="modal-footer d-flex flex-column flex-sm-row flex-sm-row-reverse justify-content-sm-between align-items-center"
+            >
+              <button
+                class="btn btn-primary"
+                type="submit"
+                data-bs-dismiss="modal"
+              >
+                Iniciar sesión
+              </button>
+              <a
+                class="text-secondary"
+                href="#"
+                data-bs-target="#exampleModalToggle2"
+                data-bs-toggle="modal"
+                data-bs-dismiss="modal"
+                >¿No tienes cuenta? Regístrate</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="modal fade"
+        id="exampleModalToggle2"
+        aria-hidden="true"
+        aria-labelledby="exampleModalToggleLabel2"
+        tabindex="-1"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header bg-primary text-white bg-gradient">
+              <h5 class="modal-title" id="exampleModalToggleLabel2">
+                Registrate
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <form>
+                <div class="mb-3">
+                  <label class="form-label" for="validationDefault01"
+                    >Nombre</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="validationDefault01"
+                    placeholder="JuanPerez"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="exampleInputEmail1" class="form-label"
+                    >Correo electrónico</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="exampleInputEmail1"
+                    aria-describedby="emailHelp"
+                    placeholder="nombre@ejemplo.com"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="exampleInputPassword1" class="form-label"
+                    >Contraseña</label
+                  >
+                  <input
+                    type="password"
+                    class="form-control"
+                    id="exampleInputPassword1"
+                    placeholder="******"
+                    required
+                  />
+                </div>
+                
+              </form>
+            </div>
+            <div class="modal-footer d-flex justify-content-center">
+              <button
+                id="btnRegistrar"
+                class="btn btn-primary"
+                data-bs-target="#modalInicioSesion"
+                data-bs-toggle="modal"
+                data-bs-dismiss="modal"
+                type="submit"
+              >
+                Registrarse
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- MODAL ALERT -->
+      <div
+        class="alert alert-success alert-dismissible d-none"
+        role="alert"
+        id="alert"
+      >
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="alert"
+        ></button>
+        Registro exitoso
       </div>
     </main>
 
@@ -471,13 +916,6 @@
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
       crossorigin="anonymous"
     ></script>
-    <script
-      type="module"
-      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
-    ></script>
-    <script
-      nomodule
-      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
-    ></script>
+    <script src="script.js" defer></script>
   </body>
 </html>

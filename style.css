@@ -2,6 +2,7 @@
 
 body {
   font-family: "Open Sans", sans-serif;
+  background-color: #f0f0f0;
 }
 .bg-header {
   background-color: #133c68;
@@ -11,22 +12,29 @@ body {
   width: 100%;
   z-index: 9999;
 }
+#alert {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  width: 50%;
+  z-index: 9999;
+}
 .hero-image {
   width: 100%;
   height: clamp(500px, 730px, 1000px);
   object-fit: unset;
 }
-.banner{
-    display: flex;
-    justify-content: space-around;
+.banner {
+  display: flex;
+  justify-content: space-around;
 }
-.banner >a>img{
-    height: 50px;
+.banner > a > img {
+  height: 50px;
 }
-.h1{
+.h1 {
   color: #133c68;
 }
-#productos{
+#productos {
   scroll-margin-top: 5rem;
 }
 @media (max-width: 575.98px) {
@@ -37,7 +45,7 @@ body {
   .hero-cta {
     width: min(92vw, 640px);
   }
-  .banner{
+  .banner {
     width: auto;
     overflow-x: auto;
     gap: 16px;
